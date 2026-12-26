@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawon Azka — Catering Tumpeng, Prasmanan & Nasi Kotak Pasuruan</title>
+    <meta
+      name="description"
+      content="Catering Pawon Azka untuk Kota Pasuruan dan sekitarnya. Pesan Tumpeng, Prasmanan, dan Nasi Kotak yang halal, higienis, dan diantar tepat waktu."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Langsung ke konten</a>
+
+    <header class="site-header" id="atas">
+      <div class="container header-inner">
+        <a class="brand" href="#atas" aria-label="Pawon Azka, kembali ke atas">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="12" fill="#1F7A4D" />
+              <path
+                d="M20 8c1.6 4.6 5.6 7.2 5.6 11.4A5.6 5.6 0 0 1 20 25a5.6 5.6 0 0 1-5.6-5.6C14.4 15.2 18.4 12.6 20 8Z"
+                fill="#F6EDD9"
+              />
+              <path
+                d="M11 28c2.6 2.8 5.6 4.2 9 4.2s6.4-1.4 9-4.2"
+                stroke="#C4A35A"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Pawon Azka</strong>
+            <small>Catering Pasuruan</small>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Navigasi utama">
+          <ul id="nav-desktop-list"></ul>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-whatsapp btn-sm header-wa" id="header-wa" href="#" target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Buka menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <nav aria-label="Navigasi seluler">
+          <ul id="nav-mobile-list"></ul>
+        </nav>
+        <a class="btn btn-whatsapp" id="mobile-wa" href="#" target="_blank" rel="noopener noreferrer">
+          Pesan via WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <main id="konten">
+      <section class="hero" id="beranda">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="badge" id="hero-badge"></p>
+            <h1 id="hero-headline"></h1>
+            <p class="hero-lead" id="hero-subheadline"></p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#paket" id="hero-primary-cta"></a>
+              <a class="btn btn-ghost" id="hero-secondary-cta" href="#" target="_blank" rel="noopener noreferrer"></a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <figure class="hero-photo">
+              <img id="hero-image" src="" alt="" width="900" height="1120" />
+            </figure>
+            <div class="hero-float">
+              <span>Siap antar</span>
+              <strong>Kota Pasuruan & sekitarnya</strong>
+            </div>
+          </div>
+          <ul class="hero-highlights" id="hero-highlights"></ul>
+        </div>
+      </section>
+
+      <section class="section" id="paket">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Katalog paket</p>
+            <h2>Pilih sajian sesuai acara Anda</h2>
+            <p>
+              Tiga jenis paket andalan Pawon Azka, lengkap dengan contoh menu dan harga. Semua harga masih contoh dan
+              bisa disesuaikan.
+            </p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Jenis paket catering" id="package-tabs"></div>
+          <p class="tab-caption" id="tab-caption"></p>
+          <div class="package-grid" id="package-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="keunggulan">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Kenapa Pawon Azka</p>
+            <h2>Dimasak dengan tenang, diantar dengan rapi</h2>
+            <p>Kami menjaga rasa rumahan, kebersihan dapur, dan ketepatan waktu agar acara Anda berjalan nyaman.</p>
+          </div>
+          <div class="advantage-grid" id="advantage-grid"></div>
+
+          <div class="steps-wrap">
+            <div class="section-head compact">
+              <p class="eyebrow">Cara pesan</p>
+              <h2>Tiga langkah, tanpa ribet</h2>
+            </div>
+            <ol class="steps" id="steps-list"></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="galeri">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Galeri & testimoni</p>
+            <h2>Hidangan yang menggugah, cerita dari pelanggan</h2>
+            <p>Foto di bawah masih contoh suasana sajian. Nanti bisa diganti dengan dokumentasi dapur Pawon Azka.</p>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+
+          <div class="testimonial-grid" id="testimonial-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="faq">
+        <div class="container faq-layout">
+          <div class="section-head">
+            <p class="eyebrow">Pertanyaan umum</p>
+            <h2>Yang sering ditanyakan sebelum memesan</h2>
+            <p>Masih ada yang ingin ditanyakan? Kirim pesan WhatsApp, kami bantu cek tanggal dan paket yang pas.</p>
+          </div>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+
+      <section class="section" id="pesan">
+        <div class="container order-layout">
+          <div class="order-copy">
+            <p class="eyebrow">Pesan cepat</p>
+            <h2>Kirim detail acara, kami lanjutkan di WhatsApp</h2>
+            <p>
+              Isi form ini, lihat estimasi harga, lalu kirim pesan yang sudah rapi. Admin akan konfirmasi ketersediaan,
+              ongkos antar, dan DP.
+            </p>
+            <ul class="order-notes">
+              <li>Pemesanan paling lambat H-2.</li>
+              <li>Harga di estimasi masih contoh dan bisa berubah setelah konsultasi.</li>
+              <li>Area antar: Kota Pasuruan dan sekitarnya.</li>
+            </ul>
+          </div>
+
+          <form class="order-form" id="order-form" novalidate>
+            <div class="field">
+              <label for="nama">Nama</label>
+              <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama pemesan" required />
+            </div>
+
+            <div class="field">
+              <label for="pilihan-paket">Jenis / Pilihan Paket</label>
+              <select id="pilihan-paket" name="paket" required>
+                <option value="">Pilih paket</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="jumlah" id="jumlah-label">Jumlah Porsi</label>
+                <input id="jumlah" name="jumlah" type="number" min="1" inputmode="numeric" placeholder="Contoh: 50" required />
+                <p class="field-hint" id="jumlah-hint">Pilih paket dulu untuk melihat minimal pemesanan.</p>
+              </div>
+              <div class="field">
+                <label for="tanggal">Tanggal Acara</label>
+                <input id="tanggal" name="tanggal" type="date" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="alamat">Area / Alamat di Pasuruan</label>
+              <input
+                id="alamat"
+                name="alamat"
+                type="text"
+                placeholder="Contoh: Bugul Kidul, dekat masjid..."
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="catatan">Catatan Tambahan</label>
+              <textarea
+                id="catatan"
+                name="catatan"
+                rows="3"
+                placeholder="Request menu, jam antar, atau pantangan makanan"
+              ></textarea>
+            </div>
+
+            <div class="estimate" id="estimate" aria-live="polite">
+              <span>Estimasi harga</span>
+              <strong id="estimate-value">Pilih paket dan jumlah</strong>
+              <small id="estimate-note">Perhitungan otomatis berdasarkan paket dan jumlah.</small>
+            </div>
+
+            <p class="form-error" id="form-error" hidden></p>
+
+            <button class="btn btn-whatsapp btn-block" type="submit">Kirim Pesanan ke WhatsApp</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand-footer" href="#atas">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect width="40" height="40" rx="12" fill="#1F7A4D" />
+                <path
+                  d="M20 8c1.6 4.6 5.6 7.2 5.6 11.4A5.6 5.6 0 0 1 20 25a5.6 5.6 0 0 1-5.6-5.6C14.4 15.2 18.4 12.6 20 8Z"
+                  fill="#F6EDD9"
+                />
+                <path
+                  d="M11 28c2.6 2.8 5.6 4.2 9 4.2s6.4-1.4 9-4.2"
+                  stroke="#C4A35A"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>Pawon Azka</strong>
+              <small>Catering rumahan Pasuruan</small>
+            </span>
+          </a>
+          <p class="footer-lead">
+            Tumpeng, prasmanan, dan nasi kotak untuk acara di <span id="footer-area"></span>.
+          </p>
+        </div>
+
+        <div>
+          <h2>Navigasi</h2>
+          <ul class="footer-nav" id="footer-nav"></ul>
+        </div>
+
+        <div>
+          <h2>Kontak</h2>
+          <p>WhatsApp: <a id="footer-wa" href="#"></a></p>
+          <p>Area layanan: <span id="footer-area-2"></span></p>
+          <p class="footer-note" id="footer-note"></p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Pawon Azka. Dimasak segar untuk momen baik Anda.</p>
+      </div>
+    </footer>
+
+    <a
+      class="float-wa"
+      id="float-wa"
+      href="#"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat WhatsApp Pawon Azka"
+    >
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path
+          fill="currentColor"
+          d="M16.02 3C9.4 3 4.04 8.28 4.04 14.8c0 2.08.56 4.1 1.62 5.88L4 29l8.52-1.62A12.1 12.1 0 0 0 16.02 26.6c6.62 0 11.98-5.28 11.98-11.8C28 8.28 22.64 3 16.02 3Zm0 21.5c-1.86 0-3.68-.5-5.26-1.44l-.38-.22-5.06.96.98-4.86-.24-.4a9.62 9.62 0 0 1-1.5-5.14c0-5.34 4.42-9.68 9.86-9.68 5.42 0 9.84 4.34 9.84 9.68 0 5.34-4.42 9.7-9.84 9.7Zm5.4-7.26c-.3-.14-1.74-.86-2.02-.96-.26-.1-.46-.14-.66.14-.2.3-.76.96-.94 1.16-.16.2-.34.22-.64.08-.3-.14-1.26-.46-2.4-1.48-.88-.78-1.48-1.76-1.66-2.06-.16-.3-.02-.46.12-.6.14-.14.3-.34.44-.52.16-.18.2-.3.3-.5.1-.2.06-.38-.02-.52-.08-.14-.66-1.58-.9-2.16-.24-.58-.48-.5-.66-.5h-.56c-.2 0-.52.08-.8.38-.26.3-1.04 1.02-1.04 2.48s1.06 2.88 1.22 3.08c.14.2 2.08 3.18 5.04 4.46 1.88.8 2.62.88 3.56.74.58-.08 1.74-.7 1.98-1.38.24-.68.24-1.26.16-1.38-.08-.12-.28-.2-.58-.34Z"
+        />
+      </svg>
+    </a>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
